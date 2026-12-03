@@ -22,54 +22,55 @@ SERIF = "Charter, 'Bitstream Charter', 'Sitka Text', Cambria, Georgia, 'Times Ne
 
 # ---------------------------------------------------------------- metro map
 
-W, H = 1320, 790
-ROW_A, ROW_B, ROW_C, ROW_D, ROW_DATA = 190, 320, 450, 580, 700
-LABEL = 20  # px in the 1320-wide canvas; GitHub shows it at ~0.64x
+W, H = 1000, 960
+R0, R1, R2, R3, R4, ROW_DATA = 220, 345, 470, 595, 720, 845
+LABEL = 19  # px in the 1000-wide canvas; GitHub shows it at ~0.85x, i.e. about body-text size
+SKILL_URL = "https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/"
 
 # id: (x, y, label, label position, available online in the AMiner web app)
+# label position: above / below, optionally "-left" (text ends at the station) or "-right".
 STATIONS = {
-    "aminer-daily-paper": (110, ROW_A, "Daily Paper", "above", False),
-    "aminer-deep-search": (260, ROW_A, "Deep Search", "above", False),
-    "scientific-taxonomy": (640, ROW_A, "Taxonomy", "above", False),
-    "deep-research": (880, ROW_A, "Deep Research", "above", False),
-    "aminer-contribution-dossier": (1050, ROW_A, "Contribution Dossier", "below", False),
-    "aminer-patent-tech-intelligence": (1210, ROW_A, "Patent Intelligence", "above-left", True),
-    "aminer-topic-selection": (130, ROW_B, "Topic Selection", "below", True),
-    "aminer-paper-deep-reading": (400, ROW_B, "Deep Reading", "below", True),
-    "aminer-experiment-to-paper": (620, ROW_B, "Experiment to Paper", "below", True),
-    "aminer-paper-writing": (840, ROW_B, "Paper Writing", "below", True),
-    "aminer-pdf-ocr": (200, ROW_C, "PDF to Markdown", "below", False),
-    "aminer-exp-extraction": (430, ROW_C, "Experiment Extraction", "above", False),
-    "sota-finder": (630, ROW_C, "SOTA Finder", "below", False),
-    "baseline-finder": (800, ROW_C, "Baseline Finder", "above", False),
-    "related-work-audit": (960, ROW_C, "Related-Work Audit", "below", False),
-    "aminer-advisor-selection": (130, ROW_D, "Advisor Selection", "below", True),
-    "aminer-thesis-writing": (320, ROW_D, "Thesis Writing", "above", True),
-    "aminer-grant-application": (500, ROW_D, "Grant Application", "below", True),
-    "pdf-citation-verifier": (680, ROW_D, "Citation Verifier", "above", False),
-    "structured-reference-audit": (880, ROW_D, "Reference Audit", "below", False),
-    "citation-faithfulness": (1100, ROW_D, "Citation Faithfulness", "below", False),
-    "paper-source-trace": (1240, ROW_D, "Source Trace", "above", False),
-    "aminer-free-academic": (420, ROW_DATA, "Free Academic", "above", False),
-    "aminer-academic-search": (900, ROW_DATA, "Academic Search", "above", False),
+    "aminer-advisor-selection": (110, R0, "Advisor Selection", "above", True),
+    "aminer-thesis-writing": (265, R0, "Thesis Writing", "below", True),
+    "aminer-grant-application": (400, R0, "Grant Application", "above", True),
+    "aminer-patent-tech-intelligence": (560, R0, "Patent Intelligence", "below", True),
+    "aminer-contribution-dossier": (740, R0, "Contribution Dossier", "above", False),
+    "aminer-daily-paper": (100, R1, "Daily Paper", "above", False),
+    "aminer-deep-search": (260, R1, "Deep Search", "above", False),
+    "scientific-taxonomy": (640, R1, "Taxonomy", "above", False),
+    "deep-research": (865, R1, "Deep Research", "below", False),
+    "aminer-topic-selection": (110, R2, "Topic Selection", "below", True),
+    "aminer-paper-deep-reading": (405, R2, "Deep Reading", "below", True),
+    "aminer-experiment-to-paper": (620, R2, "Experiment to Paper", "above", True),
+    "aminer-paper-writing": (800, R2, "Paper Writing", "below", True),
+    "aminer-pdf-ocr": (110, R3, "PDF to Markdown", "below", False),
+    "aminer-exp-extraction": (300, R3, "Experiment Extraction", "above", False),
+    "sota-finder": (470, R3, "SOTA Finder", "below", False),
+    "baseline-finder": (620, R3, "Baseline Finder", "above", False),
+    "related-work-audit": (780, R3, "Related-Work Audit", "below", False),
+    "pdf-citation-verifier": (130, R4, "Citation Verifier", "below", False),
+    "structured-reference-audit": (400, R4, "Reference Audit", "below", False),
+    "paper-source-trace": (680, R4, "Source Trace", "above", False),
+    "citation-faithfulness": (930, R4, "Citation Faithfulness", "below-left", False),
+    "aminer-free-academic": (300, ROW_DATA, "Free Academic", "above", False),
+    "aminer-academic-search": (700, ROW_DATA, "Academic Search", "above", False),
 }
 
 # name, colour, path points (station ids or (x, y) waypoints). Segments are
 # horizontal, vertical or 45 degrees so the map reads like a transit diagram.
 LINES = [
-    ("Survey", "#0ea5a4", ["aminer-daily-paper", "aminer-deep-search", (280, ROW_A),
-                           "aminer-paper-deep-reading", (520, ROW_A), "scientific-taxonomy", "deep-research"]),
+    ("Survey", "#0ea5a4", ["aminer-daily-paper", "aminer-deep-search", (280, R1),
+                           "aminer-paper-deep-reading", (530, R1), "scientific-taxonomy", "deep-research"]),
     ("Paper", "#1f6feb", ["aminer-topic-selection", "aminer-paper-deep-reading", "aminer-experiment-to-paper",
-                          "aminer-paper-writing", (1100, ROW_B), "citation-faithfulness"]),
+                          "aminer-paper-writing", (930, R2), "citation-faithfulness"]),
     ("Intelligence", "#22a06b", ["deep-research", "aminer-contribution-dossier", "aminer-patent-tech-intelligence"]),
     ("Evidence", "#e8890c", ["aminer-pdf-ocr", "aminer-exp-extraction", "sota-finder", "baseline-finder",
                              "related-work-audit"]),
-    ("Integrity", "#e5484d", ["pdf-citation-verifier", "structured-reference-audit", "citation-faithfulness",
-                              "paper-source-trace"]),
+    ("Integrity", "#e5484d", ["pdf-citation-verifier", "structured-reference-audit", "paper-source-trace",
+                              "citation-faithfulness"]),
     ("Thesis & Grant", "#8e4ec6", ["aminer-advisor-selection", "aminer-thesis-writing",
                                    "aminer-grant-application"]),
 ]
-
 
 def _points(path):
     return [STATIONS[p][:2] if isinstance(p, str) else p for p in path]
@@ -144,21 +145,26 @@ def metro(theme):
 
     # legend
     out.append(_text(40, 50, "THE RESEARCH METRO", 22, t["text"], 700, "start", extra=' letter-spacing="3"'))
-    x = 40
-    for name, colour, _ in LINES:
-        out.append(f'<rect x="{x}" y="86" width="34" height="11" rx="5.5" fill="{colour}"/>')
-        out.append(_text(x + 44, 97, name, 18, t["muted"], 500, "start"))
-        x += 70 + len(name) * 9.4
-    out.append(f'<circle cx="{x + 10}" cy="91.5" r="8.5" fill="{t["fill"]}" stroke="{t["text"]}" stroke-width="3"/>')
-    out.append(f'<circle cx="{x + 10}" cy="91.5" r="3.8" fill="{t["text"]}"/>')
-    out.append(_text(x + 27, 97, "online in AMiner", 18, t["muted"], 500, "start"))
+    items = [(name, colour) for name, colour, _ in LINES] + [("online in AMiner", None)]
+    for row, chunk in enumerate((items[:4], items[4:])):
+        x, y = 40, 92 + row * 36
+        for name, colour in chunk:
+            if colour:
+                out.append(f'<rect x="{x}" y="{y - 6}" width="34" height="11" rx="5.5" fill="{colour}"/>')
+                tx = x + 44
+            else:
+                out.append(f'<circle cx="{x + 10}" cy="{y}" r="8.5" fill="{t["fill"]}" stroke="{t["text"]}" '
+                           f'stroke-width="3"/><circle cx="{x + 10}" cy="{y}" r="3.8" fill="{t["text"]}"/>')
+                tx = x + 27
+            out.append(_text(tx, y + 6, name, 18, t["muted"], 500, "start"))
+            x = tx + len(name) * 9.6 + 34
 
     # data line: a double rail every other line ultimately runs on
-    out.append(f'<line x1="70" y1="{ROW_DATA}" x2="1270" y2="{ROW_DATA}" stroke="{t["rail"]}" '
+    out.append(f'<line x1="60" y1="{ROW_DATA}" x2="{W - 60}" y2="{ROW_DATA}" stroke="{t["rail"]}" '
                f'stroke-width="14" stroke-linecap="round"/>')
-    out.append(f'<line x1="70" y1="{ROW_DATA}" x2="1270" y2="{ROW_DATA}" stroke="{t["fill"]}" '
+    out.append(f'<line x1="60" y1="{ROW_DATA}" x2="{W - 60}" y2="{ROW_DATA}" stroke="{t["fill"]}" '
                f'stroke-width="5" stroke-linecap="round" stroke-dasharray="16 11"/>')
-    out.append(_text(660, ROW_DATA + 52, "AMiner DATA LINE  ·  papers · scholars · institutions · venues · patents",
+    out.append(_text(W // 2, ROW_DATA + 52, "AMiner DATA LINE  ·  papers · scholars · institutions · venues · patents",
                      18, t["muted"], 500, extra=' letter-spacing="0.5"'))
 
     # transit lines
@@ -175,6 +181,7 @@ def metro(theme):
 
     # stations and labels
     for sid, (x, y, label, pos, online) in STATIONS.items():
+        out.append(f'<a href="{SKILL_URL}{sid}" target="_top"><title>{escape(label)}</title>')
         interchange = usage.get(sid, 0) > 1 or y == ROW_DATA
         r, sw = (13, 4) if interchange else (9.5, 3.5)
         stroke = t["text"] if interchange else next(c for _, c, p in LINES if sid in p)
@@ -184,6 +191,7 @@ def metro(theme):
         lx, ly, anchor = _label_pos(x, y, pos)
         weight = 650 if interchange else 500
         out.append(_text(lx, ly, label, LABEL, t["text"], weight, anchor))
+        out.append("</a>")
 
     out.append("</svg>")
     return "\n".join(out)

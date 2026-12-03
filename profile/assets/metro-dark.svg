@@ -1,85 +1,132 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="790" viewBox="0 0 1320 790" role="img" aria-label="AMiner research metro map: 24 skills arranged as transit lines">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="960" viewBox="0 0 1000 960" role="img" aria-label="AMiner research metro map: 24 skills arranged as transit lines">
 <text x="40" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#e6edf3" text-anchor="start" letter-spacing="3">THE RESEARCH METRO</text>
 <rect x="40" y="86" width="34" height="11" rx="5.5" fill="#0ea5a4"/>
-<text x="84" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">Survey</text>
-<rect x="166.4" y="86" width="34" height="11" rx="5.5" fill="#1f6feb"/>
-<text x="210.4" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">Paper</text>
-<rect x="283.4" y="86" width="34" height="11" rx="5.5" fill="#22a06b"/>
-<text x="327.4" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">Intelligence</text>
-<rect x="466.2" y="86" width="34" height="11" rx="5.5" fill="#e8890c"/>
-<text x="510.2" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">Evidence</text>
-<rect x="611.4" y="86" width="34" height="11" rx="5.5" fill="#e5484d"/>
-<text x="655.4" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">Integrity</text>
-<rect x="766.0" y="86" width="34" height="11" rx="5.5" fill="#8e4ec6"/>
-<text x="810.0" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">Thesis &amp; Grant</text>
-<circle cx="977.6" cy="91.5" r="8.5" fill="#0d1117" stroke="#e6edf3" stroke-width="3"/>
-<circle cx="977.6" cy="91.5" r="3.8" fill="#e6edf3"/>
-<text x="994.6" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">online in AMiner</text>
-<line x1="70" y1="700" x2="1270" y2="700" stroke="#e6edf3" stroke-width="14" stroke-linecap="round"/>
-<line x1="70" y1="700" x2="1270" y2="700" stroke="#0d1117" stroke-width="5" stroke-linecap="round" stroke-dasharray="16 11"/>
-<text x="660" y="752" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="middle" letter-spacing="0.5">AMiner DATA LINE  ·  papers · scholars · institutions · venues · patents</text>
-<path id="line-survey" d="M110,190 L260,190 L270.0,190.0 Q280,190 286.8,197.3 L382.4,300.9 Q400,320 417.6,300.9 L502.4,209.1 Q520,190 546.0,190.0 L640,190 L880,190" fill="none" stroke="#0ea5a4" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-<path id="line-paper" d="M130,320 L400,320 L620,320 L840,320 L1074.0,320.0 Q1100,320 1100.0,346.0 L1100,580" fill="none" stroke="#1f6feb" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-<path id="line-intelligence" d="M880,190 L1050,190 L1210,190" fill="none" stroke="#22a06b" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-<path id="line-evidence" d="M200,450 L430,450 L630,450 L800,450 L960,450" fill="none" stroke="#e8890c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-<path id="line-integrity" d="M680,580 L880,580 L1100,580 L1240,580" fill="none" stroke="#e5484d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
-<path id="line-thesis" d="M130,580 L320,580 L500,580" fill="none" stroke="#8e4ec6" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">Survey</text>
+<rect x="175.6" y="86" width="34" height="11" rx="5.5" fill="#1f6feb"/>
+<text x="219.6" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">Paper</text>
+<rect x="301.6" y="86" width="34" height="11" rx="5.5" fill="#22a06b"/>
+<text x="345.6" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">Intelligence</text>
+<rect x="494.8" y="86" width="34" height="11" rx="5.5" fill="#e8890c"/>
+<text x="538.8" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">Evidence</text>
+<rect x="40" y="122" width="34" height="11" rx="5.5" fill="#e5484d"/>
+<text x="84" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">Integrity</text>
+<rect x="204.39999999999998" y="122" width="34" height="11" rx="5.5" fill="#8e4ec6"/>
+<text x="248.39999999999998" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">Thesis &amp; Grant</text>
+<circle cx="426.79999999999995" cy="128" r="8.5" fill="#0d1117" stroke="#e6edf3" stroke-width="3"/><circle cx="426.79999999999995" cy="128" r="3.8" fill="#e6edf3"/>
+<text x="443.79999999999995" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="start">online in AMiner</text>
+<line x1="60" y1="845" x2="940" y2="845" stroke="#e6edf3" stroke-width="14" stroke-linecap="round"/>
+<line x1="60" y1="845" x2="940" y2="845" stroke="#0d1117" stroke-width="5" stroke-linecap="round" stroke-dasharray="16 11"/>
+<text x="500" y="897" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#9198a1" text-anchor="middle" letter-spacing="0.5">AMiner DATA LINE  ·  papers · scholars · institutions · venues · patents</text>
+<path id="line-survey" d="M100,345 L260,345 L270.0,345.0 Q280,345 287.1,352.1 L386.6,451.6 Q405,470 423.4,451.6 L511.6,363.4 Q530,345 556.0,345.0 L640,345 L865,345" fill="none" stroke="#0ea5a4" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="line-paper" d="M110,470 L405,470 L620,470 L800,470 L904.0,470.0 Q930,470 930.0,496.0 L930,720" fill="none" stroke="#1f6feb" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="line-intelligence" d="M865,345 L758.4,238.4 Q740,220 714.0,220.0 L560,220" fill="none" stroke="#22a06b" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="line-evidence" d="M110,595 L300,595 L470,595 L620,595 L780,595" fill="none" stroke="#e8890c" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="line-integrity" d="M130,720 L400,720 L680,720 L930,720" fill="none" stroke="#e5484d" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="line-thesis" d="M110,220 L265,220 L400,220" fill="none" stroke="#8e4ec6" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="-14" y="-6.5" width="28" height="13" rx="6.5" fill="#0d1117" stroke="#1f6feb" stroke-width="2.5"><animateMotion dur="11s" repeatCount="indefinite" rotate="auto"><mpath href="#line-paper"/></animateMotion></rect>
 <rect x="-14" y="-6.5" width="28" height="13" rx="6.5" fill="#0d1117" stroke="#0ea5a4" stroke-width="2.5"><animateMotion dur="9s" repeatCount="indefinite" rotate="auto"><mpath href="#line-survey"/></animateMotion></rect>
-<circle cx="110" cy="190" r="9.5" fill="#0d1117" stroke="#0ea5a4" stroke-width="3.5"/>
-<text x="110" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Daily Paper</text>
-<circle cx="260" cy="190" r="9.5" fill="#0d1117" stroke="#0ea5a4" stroke-width="3.5"/>
-<text x="260" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Deep Search</text>
-<circle cx="640" cy="190" r="9.5" fill="#0d1117" stroke="#0ea5a4" stroke-width="3.5"/>
-<text x="640" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Taxonomy</text>
-<circle cx="880" cy="190" r="13" fill="#0d1117" stroke="#e6edf3" stroke-width="4"/>
-<text x="880" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#e6edf3" text-anchor="middle">Deep Research</text>
-<circle cx="1050" cy="190" r="9.5" fill="#0d1117" stroke="#22a06b" stroke-width="3.5"/>
-<text x="1050" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Contribution Dossier</text>
-<circle cx="1210" cy="190" r="9.5" fill="#0d1117" stroke="#22a06b" stroke-width="3.5"/>
-<circle cx="1210" cy="190" r="4.2" fill="#e6edf3"/>
-<text x="1222" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="end">Patent Intelligence</text>
-<circle cx="130" cy="320" r="9.5" fill="#0d1117" stroke="#1f6feb" stroke-width="3.5"/>
-<circle cx="130" cy="320" r="4.2" fill="#e6edf3"/>
-<text x="130" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Topic Selection</text>
-<circle cx="400" cy="320" r="13" fill="#0d1117" stroke="#e6edf3" stroke-width="4"/>
-<circle cx="400" cy="320" r="4.2" fill="#e6edf3"/>
-<text x="400" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#e6edf3" text-anchor="middle">Deep Reading</text>
-<circle cx="620" cy="320" r="9.5" fill="#0d1117" stroke="#1f6feb" stroke-width="3.5"/>
-<circle cx="620" cy="320" r="4.2" fill="#e6edf3"/>
-<text x="620" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Experiment to Paper</text>
-<circle cx="840" cy="320" r="9.5" fill="#0d1117" stroke="#1f6feb" stroke-width="3.5"/>
-<circle cx="840" cy="320" r="4.2" fill="#e6edf3"/>
-<text x="840" y="362" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Paper Writing</text>
-<circle cx="200" cy="450" r="9.5" fill="#0d1117" stroke="#e8890c" stroke-width="3.5"/>
-<text x="200" y="492" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">PDF to Markdown</text>
-<circle cx="430" cy="450" r="9.5" fill="#0d1117" stroke="#e8890c" stroke-width="3.5"/>
-<text x="430" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Experiment Extraction</text>
-<circle cx="630" cy="450" r="9.5" fill="#0d1117" stroke="#e8890c" stroke-width="3.5"/>
-<text x="630" y="492" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">SOTA Finder</text>
-<circle cx="800" cy="450" r="9.5" fill="#0d1117" stroke="#e8890c" stroke-width="3.5"/>
-<text x="800" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Baseline Finder</text>
-<circle cx="960" cy="450" r="9.5" fill="#0d1117" stroke="#e8890c" stroke-width="3.5"/>
-<text x="960" y="492" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Related-Work Audit</text>
-<circle cx="130" cy="580" r="9.5" fill="#0d1117" stroke="#8e4ec6" stroke-width="3.5"/>
-<circle cx="130" cy="580" r="4.2" fill="#e6edf3"/>
-<text x="130" y="622" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Advisor Selection</text>
-<circle cx="320" cy="580" r="9.5" fill="#0d1117" stroke="#8e4ec6" stroke-width="3.5"/>
-<circle cx="320" cy="580" r="4.2" fill="#e6edf3"/>
-<text x="320" y="554" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Thesis Writing</text>
-<circle cx="500" cy="580" r="9.5" fill="#0d1117" stroke="#8e4ec6" stroke-width="3.5"/>
-<circle cx="500" cy="580" r="4.2" fill="#e6edf3"/>
-<text x="500" y="622" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Grant Application</text>
-<circle cx="680" cy="580" r="9.5" fill="#0d1117" stroke="#e5484d" stroke-width="3.5"/>
-<text x="680" y="554" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Citation Verifier</text>
-<circle cx="880" cy="580" r="9.5" fill="#0d1117" stroke="#e5484d" stroke-width="3.5"/>
-<text x="880" y="622" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Reference Audit</text>
-<circle cx="1100" cy="580" r="13" fill="#0d1117" stroke="#e6edf3" stroke-width="4"/>
-<text x="1100" y="622" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#e6edf3" text-anchor="middle">Citation Faithfulness</text>
-<circle cx="1240" cy="580" r="9.5" fill="#0d1117" stroke="#e5484d" stroke-width="3.5"/>
-<text x="1240" y="554" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#e6edf3" text-anchor="middle">Source Trace</text>
-<circle cx="420" cy="700" r="13" fill="#0d1117" stroke="#e6edf3" stroke-width="4"/>
-<text x="420" y="674" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#e6edf3" text-anchor="middle">Free Academic</text>
-<circle cx="900" cy="700" r="13" fill="#0d1117" stroke="#e6edf3" stroke-width="4"/>
-<text x="900" y="674" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="20" font-weight="650" fill="#e6edf3" text-anchor="middle">Academic Search</text>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-advisor-selection" target="_top"><title>Advisor Selection</title>
+<circle cx="110" cy="220" r="9.5" fill="#0d1117" stroke="#8e4ec6" stroke-width="3.5"/>
+<circle cx="110" cy="220" r="4.2" fill="#e6edf3"/>
+<text x="110" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Advisor Selection</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-thesis-writing" target="_top"><title>Thesis Writing</title>
+<circle cx="265" cy="220" r="9.5" fill="#0d1117" stroke="#8e4ec6" stroke-width="3.5"/>
+<circle cx="265" cy="220" r="4.2" fill="#e6edf3"/>
+<text x="265" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Thesis Writing</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-grant-application" target="_top"><title>Grant Application</title>
+<circle cx="400" cy="220" r="9.5" fill="#0d1117" stroke="#8e4ec6" stroke-width="3.5"/>
+<circle cx="400" cy="220" r="4.2" fill="#e6edf3"/>
+<text x="400" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Grant Application</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-patent-tech-intelligence" target="_top"><title>Patent Intelligence</title>
+<circle cx="560" cy="220" r="9.5" fill="#0d1117" stroke="#22a06b" stroke-width="3.5"/>
+<circle cx="560" cy="220" r="4.2" fill="#e6edf3"/>
+<text x="560" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Patent Intelligence</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-contribution-dossier" target="_top"><title>Contribution Dossier</title>
+<circle cx="740" cy="220" r="9.5" fill="#0d1117" stroke="#22a06b" stroke-width="3.5"/>
+<text x="740" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Contribution Dossier</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-daily-paper" target="_top"><title>Daily Paper</title>
+<circle cx="100" cy="345" r="9.5" fill="#0d1117" stroke="#0ea5a4" stroke-width="3.5"/>
+<text x="100" y="319" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Daily Paper</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-deep-search" target="_top"><title>Deep Search</title>
+<circle cx="260" cy="345" r="9.5" fill="#0d1117" stroke="#0ea5a4" stroke-width="3.5"/>
+<text x="260" y="319" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Deep Search</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/scientific-taxonomy" target="_top"><title>Taxonomy</title>
+<circle cx="640" cy="345" r="9.5" fill="#0d1117" stroke="#0ea5a4" stroke-width="3.5"/>
+<text x="640" y="319" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Taxonomy</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/deep-research" target="_top"><title>Deep Research</title>
+<circle cx="865" cy="345" r="13" fill="#0d1117" stroke="#e6edf3" stroke-width="4"/>
+<text x="865" y="387" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="650" fill="#e6edf3" text-anchor="middle">Deep Research</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-topic-selection" target="_top"><title>Topic Selection</title>
+<circle cx="110" cy="470" r="9.5" fill="#0d1117" stroke="#1f6feb" stroke-width="3.5"/>
+<circle cx="110" cy="470" r="4.2" fill="#e6edf3"/>
+<text x="110" y="512" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Topic Selection</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-paper-deep-reading" target="_top"><title>Deep Reading</title>
+<circle cx="405" cy="470" r="13" fill="#0d1117" stroke="#e6edf3" stroke-width="4"/>
+<circle cx="405" cy="470" r="4.2" fill="#e6edf3"/>
+<text x="405" y="512" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="650" fill="#e6edf3" text-anchor="middle">Deep Reading</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-experiment-to-paper" target="_top"><title>Experiment to Paper</title>
+<circle cx="620" cy="470" r="9.5" fill="#0d1117" stroke="#1f6feb" stroke-width="3.5"/>
+<circle cx="620" cy="470" r="4.2" fill="#e6edf3"/>
+<text x="620" y="444" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Experiment to Paper</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-paper-writing" target="_top"><title>Paper Writing</title>
+<circle cx="800" cy="470" r="9.5" fill="#0d1117" stroke="#1f6feb" stroke-width="3.5"/>
+<circle cx="800" cy="470" r="4.2" fill="#e6edf3"/>
+<text x="800" y="512" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Paper Writing</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-pdf-ocr" target="_top"><title>PDF to Markdown</title>
+<circle cx="110" cy="595" r="9.5" fill="#0d1117" stroke="#e8890c" stroke-width="3.5"/>
+<text x="110" y="637" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">PDF to Markdown</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-exp-extraction" target="_top"><title>Experiment Extraction</title>
+<circle cx="300" cy="595" r="9.5" fill="#0d1117" stroke="#e8890c" stroke-width="3.5"/>
+<text x="300" y="569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Experiment Extraction</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/sota-finder" target="_top"><title>SOTA Finder</title>
+<circle cx="470" cy="595" r="9.5" fill="#0d1117" stroke="#e8890c" stroke-width="3.5"/>
+<text x="470" y="637" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">SOTA Finder</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/baseline-finder" target="_top"><title>Baseline Finder</title>
+<circle cx="620" cy="595" r="9.5" fill="#0d1117" stroke="#e8890c" stroke-width="3.5"/>
+<text x="620" y="569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Baseline Finder</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/related-work-audit" target="_top"><title>Related-Work Audit</title>
+<circle cx="780" cy="595" r="9.5" fill="#0d1117" stroke="#e8890c" stroke-width="3.5"/>
+<text x="780" y="637" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Related-Work Audit</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/pdf-citation-verifier" target="_top"><title>Citation Verifier</title>
+<circle cx="130" cy="720" r="9.5" fill="#0d1117" stroke="#e5484d" stroke-width="3.5"/>
+<text x="130" y="762" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Citation Verifier</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/structured-reference-audit" target="_top"><title>Reference Audit</title>
+<circle cx="400" cy="720" r="9.5" fill="#0d1117" stroke="#e5484d" stroke-width="3.5"/>
+<text x="400" y="762" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Reference Audit</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/paper-source-trace" target="_top"><title>Source Trace</title>
+<circle cx="680" cy="720" r="9.5" fill="#0d1117" stroke="#e5484d" stroke-width="3.5"/>
+<text x="680" y="694" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#e6edf3" text-anchor="middle">Source Trace</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/citation-faithfulness" target="_top"><title>Citation Faithfulness</title>
+<circle cx="930" cy="720" r="13" fill="#0d1117" stroke="#e6edf3" stroke-width="4"/>
+<text x="942" y="762" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="650" fill="#e6edf3" text-anchor="end">Citation Faithfulness</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-free-academic" target="_top"><title>Free Academic</title>
+<circle cx="300" cy="845" r="13" fill="#0d1117" stroke="#e6edf3" stroke-width="4"/>
+<text x="300" y="819" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="650" fill="#e6edf3" text-anchor="middle">Free Academic</text>
+</a>
+<a href="https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-academic-search" target="_top"><title>Academic Search</title>
+<circle cx="700" cy="845" r="13" fill="#0d1117" stroke="#e6edf3" stroke-width="4"/>
+<text x="700" y="819" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="19" font-weight="650" fill="#e6edf3" text-anchor="middle">Academic Search</text>
+</a>
 </svg>
