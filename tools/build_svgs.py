@@ -159,29 +159,13 @@ def metro(theme):
 
 def header(theme):
     t = THEMES[theme]
-    w, h = 1320, 330
+    w, h = 1320, 190
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" '
-           f'aria-label="AMiner Research Skills: Real Academic Data for AI Agents. AMiner Team, Z.ai.">']
-    out.append(_text(40, 34, "OPEN RESEARCH SKILLS  ·  MIT LICENSE", 12.5, t["muted"], 600, "start",
-                     extra=' letter-spacing="1.6"'))
-    out.append(_text(w - 40, 34, "github.com/AMinerOrg", 12.5, t["muted"], 600, "end", extra=' letter-spacing="1.6"'))
-    out.append(f'<line x1="40" y1="50" x2="{w - 40}" y2="50" stroke="{t["rule"]}" stroke-width="1.5"/>')
-
-    # title, typeset like a paper
-    out.append(_text(w // 2, 128, "AMiner Research Skills:", 52, t["text"], 600, family=SERIF))
-    out.append(_text(w // 2, 188, "Real Academic Data for AI Agents", 52, t["text"], 600, family=SERIF))
-    out.append(f'<text x="{w // 2}" y="238" font-family="{SERIF}" font-size="22" fill="{t["text"]}" '
-               f'text-anchor="middle">AMiner Team<tspan dy="-9" font-size="14">1</tspan></text>')
-    out.append(f'<text x="{w // 2}" y="268" font-family="{SERIF}" font-size="17" font-style="italic" '
-               f'fill="{t["muted"]}" text-anchor="middle"><tspan dy="-7" font-size="12">1</tspan>'
-               f'<tspan dy="7">Z.ai / AMiner  ·  www.aminer.cn</tspan></text>')
-
-    # blinking caret after the keywords line: the "paper" is still being written
-    kw = "Keywords: AI agents · academic knowledge graph · research workflows · verifiable citations"
-    out.append(f'<text x="{w // 2}" y="312" font-family="{SERIF}" font-size="14.5" font-style="italic" '
-               f'fill="{t["muted"]}" text-anchor="middle">{escape(kw)}<tspan dx="3" font-style="normal">▍'
-               f'<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" '
-               f'repeatCount="indefinite"/></tspan></text>')
+           f'aria-label="Powering AI for Scientific Discovery. AMiner, Tsinghua KEG × Z.ai.">']
+    out.append(_text(w // 2, 98, "Powering AI for Scientific Discovery", 64, t["text"], 600, family=SERIF))
+    out.append(f'<text x="{w // 2}" y="162" font-family="{SERIF}" font-size="31" fill="{t["muted"]}" '
+               f'text-anchor="middle"><tspan font-weight="700" fill="{t["text"]}">AMiner</tspan>'
+               f'<tspan font-style="italic">  ·  Tsinghua KEG × Z.ai</tspan></text>')
     out.append("</svg>")
     return "\n".join(out)
 

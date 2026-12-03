@@ -1,8 +1,9 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Powering AI for Scientific Discovery. AMiner, Tsinghua KEG × Z.ai." src="assets/header-light.svg" width="100%">
+</picture>
+
 <div align="center">
-
-# Powering AI for Scientific Discovery
-
-**AMiner** · Tsinghua KEG × Zhipu AI
 
 📚 **330M+** papers · 👥 **68M+** scholars · 🔬 **180M+** patents · Since **2006**
 
