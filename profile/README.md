@@ -1,35 +1,31 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Powering AI for Scientific Discovery. AMiner, Tsinghua KEG × Z.ai." src="assets/header-light.svg" width="100%">
+  <img alt="Powering AI for Scientific Discovery. AMiner, Tsinghua KEG × Z.ai. 330M+ papers, 68M+ scholars, 180M+ patents, founded 2006." src="assets/header-light.svg" width="100%">
 </picture>
 
 <div align="center">
 
-📚 **330M+** papers · 👥 **68M+** scholars · 🔬 **180M+** patents · Since **2006**
-
-🚀 [Get Started](https://www.aminer.cn) · 🧪 [Research Skills](https://github.com/AMinerOrg/aminer-research-skills) · 🏆 [AI 2000](https://www.aminer.cn/ai2000) · 🔌 [Data API](https://www.aminer.cn/open/docs)
+**[Get Started](https://www.aminer.cn)** &nbsp;·&nbsp; **[Research Skills](https://github.com/AMinerOrg/aminer-research-skills)** &nbsp;·&nbsp; **[AI 2000](https://www.aminer.cn/ai2000)** &nbsp;·&nbsp; **[Data API](https://www.aminer.cn/open/docs)**
 
 </div>
 
-## 📖 About AMiner
+## About AMiner
 
 AI agents write fluently about research — and often get the facts wrong. AMiner grounds them in real academic data.
 
 Born as **ArnetMiner** at Tsinghua in 2006, our founding paper won the inaugural **ACM SIGKDD Test of Time Award for Applied Science** — and the same KEG lineage went on to build **GLM**. Today, AMiner unites two decades of academic data with frontier AI to empower researchers and accelerate scientific discovery.
 
-## 🌐 AMiner Platform
+## AMiner Platform
 
 Research workflows that run directly in the AMiner web app — no setup required:
 
-✅ **Real academic data** — papers, researchers, institutions, topics, and patents
+- **Real academic data** — papers, researchers, institutions, topics, and patents
+- **Traceable evidence** — every step grounded in checkable sources
+- **End-to-end workflows** — from topic selection to literature review and paper writing
 
-✅ **Traceable evidence** — every step grounded in checkable sources
+**[Try AMiner →](https://www.aminer.cn)**
 
-✅ **End-to-end workflows** — from topic selection to literature review and paper writing
-
-👉 [Try AMiner](https://www.aminer.cn) →
-
-## 🧪 Research Skills
+## Research Skills
 
 **[aminer-research-skills](https://github.com/AMinerOrg/aminer-research-skills)** is our flagship open-source repository: 24 agent skills covering the full research lifecycle, grounded in real AMiner data. One command installs them into Claude Code, Codex, OpenClaw, and other agents:
 
@@ -54,7 +50,7 @@ npx skills add AMinerOrg/aminer-research-skills --agent claude-code --skill '*' 
 | ![Thesis & Grant](https://img.shields.io/badge/Thesis_%26_Grant-8e4ec6?style=flat-square) | [Advisor Selection ◉](https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-advisor-selection) → [Thesis Writing ◉](https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-thesis-writing) → [Grant Application ◉](https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-grant-application) |
 | ![AMiner Data](https://img.shields.io/badge/AMiner_Data-1f2328?style=flat-square) | [Free Academic](https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-free-academic) ⇄ [Academic Search](https://github.com/AMinerOrg/aminer-research-skills/tree/main/skills/aminer-academic-search) |
 
-👉 [Browse all 24 skills](https://github.com/AMinerOrg/aminer-research-skills) →
+**[Browse all 24 skills →](https://github.com/AMinerOrg/aminer-research-skills)**
 
 ---
 
